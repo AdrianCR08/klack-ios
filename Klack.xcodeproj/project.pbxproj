@@ -6,6 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3AD17AB82F3076E600C42AD1 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AB52F3076E600C42AD1 /* HomeView.swift */; };
+		3AD17AB92F3076E600C42AD1 /* KlackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AB62F3076E600C42AD1 /* KlackApp.swift */; };
+		3AD17ABA2F3076E600C42AD1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AD17AB42F3076E600C42AD1 /* Assets.xcassets */; };
+		3AD17AC22F3077EB00C42AD1 /* KlackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AC02F3077EB00C42AD1 /* KlackTests.swift */; };
+		3AD17AC62F3077EE00C42AD1 /* KlackUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AC32F3077EE00C42AD1 /* KlackUITests.swift */; };
+		3AD17AC72F3077EE00C42AD1 /* KlackUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AC42F3077EE00C42AD1 /* KlackUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		3A43FD8C2F30695800C6A800 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,25 +36,13 @@
 		3A43FD7E2F30695700C6A800 /* Klack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Klack.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3A43FD8B2F30695800C6A800 /* KlackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KlackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		3A43FD952F30695800C6A800 /* KlackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KlackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3AD17AB42F3076E600C42AD1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3AD17AB52F3076E600C42AD1 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		3AD17AB62F3076E600C42AD1 /* KlackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KlackApp.swift; sourceTree = "<group>"; };
+		3AD17AC02F3077EB00C42AD1 /* KlackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KlackTests.swift; sourceTree = "<group>"; };
+		3AD17AC32F3077EE00C42AD1 /* KlackUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KlackUITests.swift; sourceTree = "<group>"; };
+		3AD17AC42F3077EE00C42AD1 /* KlackUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KlackUITestsLaunchTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		3A43FD802F30695700C6A800 /* Klack */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Klack;
-			sourceTree = "<group>";
-		};
-		3A43FD8E2F30695800C6A800 /* KlackTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = KlackTests;
-			sourceTree = "<group>";
-		};
-		3A43FD982F30695800C6A800 /* KlackUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = KlackUITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		3A43FD7B2F30695700C6A800 /* Frameworks */ = {
@@ -75,9 +72,9 @@
 		3A43FD752F30695700C6A800 = {
 			isa = PBXGroup;
 			children = (
-				3A43FD802F30695700C6A800 /* Klack */,
-				3A43FD8E2F30695800C6A800 /* KlackTests */,
-				3A43FD982F30695800C6A800 /* KlackUITests */,
+				3AD17AB72F3076E600C42AD1 /* Klack */,
+				3AD17AC12F3077EB00C42AD1 /* KlackTests */,
+				3AD17AC52F3077EE00C42AD1 /* KlackUITests */,
 				3A43FD7F2F30695700C6A800 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +87,81 @@
 				3A43FD952F30695800C6A800 /* KlackUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		3AD17AB72F3076E600C42AD1 /* Klack */ = {
+			isa = PBXGroup;
+			children = (
+				3AD17ABF2F3077C400C42AD1 /* Resources */,
+				3AD17ABE2F3077BF00C42AD1 /* Shared */,
+				3AD17ABD2F3077B800C42AD1 /* Core */,
+				3AD17ABC2F3077A700C42AD1 /* Features */,
+				3AD17ABB2F30779200C42AD1 /* App */,
+			);
+			path = Klack;
+			sourceTree = "<group>";
+		};
+		3AD17ABB2F30779200C42AD1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3AD17AB62F3076E600C42AD1 /* KlackApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3AD17ABC2F3077A700C42AD1 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				3AD17AC82F307ADC00C42AD1 /* Home */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		3AD17ABD2F3077B800C42AD1 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		3AD17ABE2F3077BF00C42AD1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		3AD17ABF2F3077C400C42AD1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3AD17AB42F3076E600C42AD1 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		3AD17AC12F3077EB00C42AD1 /* KlackTests */ = {
+			isa = PBXGroup;
+			children = (
+				3AD17AC02F3077EB00C42AD1 /* KlackTests.swift */,
+			);
+			path = KlackTests;
+			sourceTree = "<group>";
+		};
+		3AD17AC52F3077EE00C42AD1 /* KlackUITests */ = {
+			isa = PBXGroup;
+			children = (
+				3AD17AC32F3077EE00C42AD1 /* KlackUITests.swift */,
+				3AD17AC42F3077EE00C42AD1 /* KlackUITestsLaunchTests.swift */,
+			);
+			path = KlackUITests;
+			sourceTree = "<group>";
+		};
+		3AD17AC82F307ADC00C42AD1 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				3AD17AB52F3076E600C42AD1 /* HomeView.swift */,
+			);
+			path = Home;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -106,9 +178,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				3A43FD802F30695700C6A800 /* Klack */,
 			);
 			name = Klack;
 			packageProductDependencies = (
@@ -130,9 +199,6 @@
 			dependencies = (
 				3A43FD8D2F30695800C6A800 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				3A43FD8E2F30695800C6A800 /* KlackTests */,
-			);
 			name = KlackTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +218,6 @@
 			);
 			dependencies = (
 				3A43FD972F30695800C6A800 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				3A43FD982F30695800C6A800 /* KlackUITests */,
 			);
 			name = KlackUITests;
 			packageProductDependencies = (
@@ -212,6 +275,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3AD17ABA2F3076E600C42AD1 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +300,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3AD17AB82F3076E600C42AD1 /* HomeView.swift in Sources */,
+				3AD17AB92F3076E600C42AD1 /* KlackApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -243,6 +309,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3AD17AC22F3077EB00C42AD1 /* KlackTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -250,6 +317,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3AD17AC62F3077EE00C42AD1 /* KlackUITests.swift in Sources */,
+				3AD17AC72F3077EE00C42AD1 /* KlackUITestsLaunchTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

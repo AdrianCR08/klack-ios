@@ -11,7 +11,7 @@ import SwiftUI
 struct KlackApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
         }
     }
 }
