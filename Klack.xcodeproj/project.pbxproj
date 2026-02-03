@@ -7,12 +7,18 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3A15119A2F31C092006EDD49 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A1511992F31C092006EDD49 /* Config.swift */; };
 		3AD17AB82F3076E600C42AD1 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AB52F3076E600C42AD1 /* HomeView.swift */; };
 		3AD17AB92F3076E600C42AD1 /* KlackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AB62F3076E600C42AD1 /* KlackApp.swift */; };
 		3AD17ABA2F3076E600C42AD1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AD17AB42F3076E600C42AD1 /* Assets.xcassets */; };
 		3AD17AC22F3077EB00C42AD1 /* KlackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AC02F3077EB00C42AD1 /* KlackTests.swift */; };
 		3AD17AC62F3077EE00C42AD1 /* KlackUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AC32F3077EE00C42AD1 /* KlackUITests.swift */; };
 		3AD17AC72F3077EE00C42AD1 /* KlackUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AC42F3077EE00C42AD1 /* KlackUITestsLaunchTests.swift */; };
+		3AD17ADD2F307F8500C42AD1 /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17ADC2F307F8500C42AD1 /* Movie.swift */; };
+		3AD17ADF2F307FC500C42AD1 /* MovieResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17ADE2F307FC500C42AD1 /* MovieResponse.swift */; };
+		3AD17AE12F307FFE00C42AD1 /* MovieService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AE02F307FFE00C42AD1 /* MovieService.swift */; };
+		3AD17AE32F30802A00C42AD1 /* HomeModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AE22F30802A00C42AD1 /* HomeModel.swift */; };
+		3AD17AE52F30804300C42AD1 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD17AE42F30804300C42AD1 /* HomeViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -33,6 +39,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		3A1511962F31BB61006EDD49 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Secrets.xcconfig; path = Klack/Core/Secrets.xcconfig; sourceTree = "<group>"; };
+		3A1511982F31BEFA006EDD49 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3A1511992F31C092006EDD49 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
 		3A43FD7E2F30695700C6A800 /* Klack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Klack.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3A43FD8B2F30695800C6A800 /* KlackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KlackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		3A43FD952F30695800C6A800 /* KlackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KlackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -42,6 +51,11 @@
 		3AD17AC02F3077EB00C42AD1 /* KlackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KlackTests.swift; sourceTree = "<group>"; };
 		3AD17AC32F3077EE00C42AD1 /* KlackUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KlackUITests.swift; sourceTree = "<group>"; };
 		3AD17AC42F3077EE00C42AD1 /* KlackUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KlackUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		3AD17ADC2F307F8500C42AD1 /* Movie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Movie.swift; sourceTree = "<group>"; };
+		3AD17ADE2F307FC500C42AD1 /* MovieResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieResponse.swift; sourceTree = "<group>"; };
+		3AD17AE02F307FFE00C42AD1 /* MovieService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieService.swift; sourceTree = "<group>"; };
+		3AD17AE22F30802A00C42AD1 /* HomeModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeModel.swift; sourceTree = "<group>"; };
+		3AD17AE42F30804300C42AD1 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -72,6 +86,7 @@
 		3A43FD752F30695700C6A800 = {
 			isa = PBXGroup;
 			children = (
+				3A1511962F31BB61006EDD49 /* Secrets.xcconfig */,
 				3AD17AB72F3076E600C42AD1 /* Klack */,
 				3AD17AC12F3077EB00C42AD1 /* KlackTests */,
 				3AD17AC52F3077EE00C42AD1 /* KlackUITests */,
@@ -92,6 +107,7 @@
 		3AD17AB72F3076E600C42AD1 /* Klack */ = {
 			isa = PBXGroup;
 			children = (
+				3A1511982F31BEFA006EDD49 /* Info.plist */,
 				3AD17ABF2F3077C400C42AD1 /* Resources */,
 				3AD17ABE2F3077BF00C42AD1 /* Shared */,
 				3AD17ABD2F3077B800C42AD1 /* Core */,
@@ -112,6 +128,7 @@
 		3AD17ABC2F3077A700C42AD1 /* Features */ = {
 			isa = PBXGroup;
 			children = (
+				3AD17ADB2F307F6200C42AD1 /* Movie */,
 				3AD17AC82F307ADC00C42AD1 /* Home */,
 			);
 			path = Features;
@@ -120,6 +137,7 @@
 		3AD17ABD2F3077B800C42AD1 /* Core */ = {
 			isa = PBXGroup;
 			children = (
+				3A1511992F31C092006EDD49 /* Config.swift */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -160,8 +178,20 @@
 			isa = PBXGroup;
 			children = (
 				3AD17AB52F3076E600C42AD1 /* HomeView.swift */,
+				3AD17AE22F30802A00C42AD1 /* HomeModel.swift */,
+				3AD17AE42F30804300C42AD1 /* HomeViewModel.swift */,
 			);
 			path = Home;
+			sourceTree = "<group>";
+		};
+		3AD17ADB2F307F6200C42AD1 /* Movie */ = {
+			isa = PBXGroup;
+			children = (
+				3AD17ADC2F307F8500C42AD1 /* Movie.swift */,
+				3AD17ADE2F307FC500C42AD1 /* MovieResponse.swift */,
+				3AD17AE02F307FFE00C42AD1 /* MovieService.swift */,
+			);
+			path = Movie;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -301,7 +331,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				3AD17AB82F3076E600C42AD1 /* HomeView.swift in Sources */,
+				3AD17ADF2F307FC500C42AD1 /* MovieResponse.swift in Sources */,
+				3AD17AE52F30804300C42AD1 /* HomeViewModel.swift in Sources */,
+				3AD17AE32F30802A00C42AD1 /* HomeModel.swift in Sources */,
 				3AD17AB92F3076E600C42AD1 /* KlackApp.swift in Sources */,
+				3A15119A2F31C092006EDD49 /* Config.swift in Sources */,
+				3AD17ADD2F307F8500C42AD1 /* Movie.swift in Sources */,
+				3AD17AE12F307FFE00C42AD1 /* MovieService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -340,6 +376,7 @@
 /* Begin XCBuildConfiguration section */
 		3A43FD9D2F30695800C6A800 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3A1511962F31BB61006EDD49 /* Secrets.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -404,6 +441,7 @@
 		};
 		3A43FD9E2F30695800C6A800 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3A1511962F31BB61006EDD49 /* Secrets.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -469,6 +507,8 @@
 				DEVELOPMENT_TEAM = 38M58BRSRJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Klack/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -501,6 +541,8 @@
 				DEVELOPMENT_TEAM = 38M58BRSRJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Klack/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

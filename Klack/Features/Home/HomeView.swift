@@ -8,14 +8,27 @@
 import SwiftUI
 
 struct HomeView: View {
+    @StateObject private var viewModel = HomeViewModel()
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        NavigationView {
+            Group {
+                if viewModel.isLoading {
+                    ProgressView("Loading movies...")
+                } else if let error = viewModel.errorMessage {
+                    Text(error)
+                        .foregroundColor(.red)
+                } else {
+                    List(viewModel.movies) { movie in
+                        Text(movie.title)
+                    }
+                }
+            }
+            .navigationTitle("Trending Movies")
         }
-        .padding()
+        .task {
+            await viewModel.loadTrendingMovies()
+        }
     }
 }
 
